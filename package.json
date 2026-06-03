@@ -1,5 +1,5 @@
 {
-  "name": "p5-v2-ts-global-mode-template",
+  "name": "p5-v2-ts-instance-mode-template",
   "private": true,
   "version": "0.0.0",
   "type": "module",
